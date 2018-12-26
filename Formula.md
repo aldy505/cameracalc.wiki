@@ -18,6 +18,8 @@ There are three elements in the exposure triangle: **shutter speed, aperture, an
 
 I think there are so many ways to calculate for an exposure, but I find that this way is easier for me:
 
+![](https://cdn.pbrd.co/images/HTvAl6m.jpg)
+
 `aperture = ( (1 / (2 * fps)) * foot-candle * Constant ) / ISO`
 
 where each Constant for each FPS is different (I'll develop a new one later on)
@@ -32,8 +34,16 @@ where each Constant for each FPS is different (I'll develop a new one later on)
 
 This is just a reverse formula with finding the aperture:
 
+![](https://cdn.pbrd.co/images/HTvARNB.jpg)
+
 `foot-candle = ( aperture / ( ( 1 / (2 * fps) ) * ISO * Constant`
 
 ## Possible calculation
 
 There might be more possibilities rather than just calculating how much ISO you'll need, something like how much is the lux or foot-candle with X lighting from Y distance, using inverse square law. I am currently developing a photo-metric database, and I will shortly learn on implementing somewhat huge database to be executed by JavaScript.
+
+Here's the Newton's Inverse Square Law formula, if you're curious about it:
+
+![](https://cdn.pbrd.co/images/HTvAYsi.jpg)
+
+You can use feet or meters for distance (it depends whether you're using imperial or metrics system) and you can use both foot-candle and lux.
