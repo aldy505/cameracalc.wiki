@@ -21,8 +21,11 @@ I think there are so many ways to calculate for an exposure, but I find that thi
 `aperture = ( (1 / (2 * fps)) * foot-candle * Constant ) / ISO`
 
 where each Constant for each FPS is different (I'll develop a new one later on)
+
 `24 fps-based (valid for 24, 48, 72, and 96 fps): 0.009696`
+
 `25 fps-based (valid for 25, 50, 75, and 100 fps): 0.0099`
+
 `30 fps-based (valid for 30, 60, 90, and 120 fps): 0.01086`
 
 ## On finding foot-candle/lux
